@@ -4,7 +4,7 @@
 
 A passionate Software Engineer with **9 years of experience** in designing, developing, and delivering scalable enterprise applications using modern JavaScript technologies.
 
-I specialize in building high-performance web applications using **Angular, Node.js, Express.js, TypeScript, and MEAN Stack technologies**. Over the years, I have worked on enterprise-grade solutions that serve millions of users.
+I specialize in building high-performance web applications using **Angular, Node.js, Express.js, TypeScript, and MEAN Stack technologies**. Over the years, I have worked on enterprise-grade solutions.
 
 ---
 
