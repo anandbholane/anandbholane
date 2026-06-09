@@ -1,10 +1,10 @@
-# Hi 👋 I'm [Anand Bholane]
+# Hi 👋 I'm Anand Bholane
 
 ## 🚀 Senior Software Engineer | Frontend Architect | Full Stack Developer
 
 A passionate Software Engineer with **9 years of experience** in designing, developing, and delivering scalable enterprise applications using modern JavaScript technologies.
 
-I specialize in building high-performance web applications using **Angular, Node.js, Express.js, TypeScript, and MEAN Stack technologies**. Over the years, I have worked on enterprise-grade solutions, cloud integrations, CI/CD automation, and containerized deployments.
+I specialize in building high-performance web applications using **Angular, Node.js, Express.js, TypeScript, and MEAN Stack technologies**. Over the years, I have worked on enterprise-grade solutions that serve millions of users.
 
 ---
 
@@ -97,6 +97,17 @@ I specialize in building high-performance web applications using **Angular, Node
 
 ---
 
+## 🤖 GitHub Copilot Showcase
+
+### AI-Assisted Development Excellence
+- **Model Context Protocol (MCP) Server Integration**: Leveraging MCP servers for enhanced context awareness and intelligent code generation, enabling Copilot to provide more precise and contextual suggestions.
+- **Custom Instruction Files**: Crafted detailed `.copilot-instructions.md` files to guide AI-assisted development with project-specific best practices and architectural patterns.
+- **Prompt Engineering**: Created optimized prompt templates and system instructions to enhance code quality, consistency, and productivity across projects.
+- **Intelligent Code Generation**: Utilizing GitHub Copilot to accelerate development cycles while maintaining code quality and architectural integrity.
+- **AI-Driven Code Reviews**: Leveraging Copilot for enhanced code review processes and identifying potential improvements in existing codebases.
+
+---
+
 ## 🔥 Current Focus
 
 - Angular Enterprise Architecture
@@ -104,7 +115,9 @@ I specialize in building high-performance web applications using **Angular, Node
 - Docker & Containerization
 - CI/CD Best Practices
 - Cloud Native Development
-- AI-Assisted Development using GitHub Copilot
+- **AI-Assisted Development using GitHub Copilot**
+- **MCP Server Integration & Configuration**
+- **Prompt Engineering & Instruction Design**
 
 ---
 
@@ -113,8 +126,9 @@ I specialize in building high-performance web applications using **Angular, Node
 - Advanced System Design
 - Microservices Architecture
 - Kubernetes
-- AI Development Tools
+- AI Development Tools & Copilot Extensions
 - Cloud-Native Applications
+- Advanced Prompt Engineering Techniques
 
 ---
 
@@ -124,4 +138,4 @@ I specialize in building high-performance web applications using **Angular, Node
 
 ---
 
-> "Building scalable software solutions with clean architecture and modern engineering practices."
+> "Building scalable software solutions with clean architecture, modern engineering practices, and AI-assisted development tools."
